@@ -1,0 +1,5 @@
+@echo off
+echo E-Commerce Development
+echo Online Store Management System
+echo Version 1.0.0
+pause
